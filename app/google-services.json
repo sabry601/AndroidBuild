@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "713734795928",
+    "firebase_url": "https://mikrotikdiscovery-default-rtdb.firebaseio.com",
+    "project_id": "mikrotikdiscovery",
+    "storage_bucket": "mikrotikdiscovery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713734795928:android:f1d4ea99f724f029cf56ed",
+        "android_client_info": {
+          "package_name": "com.example.routersapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxPwThdwaggfjhu2-9WLGiT3lHIrcTIu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

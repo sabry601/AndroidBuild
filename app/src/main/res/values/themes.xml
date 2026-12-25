@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.RoutersApp" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0F1522</item>
+        <item name="android:navigationBarColor">#0F1522</item>
+    </style>
+</resources>
